@@ -1,8 +1,4 @@
-import os, zipfile, textwrap
 
-base = "/mnt/data/github_profile_enhanced"
-os.makedirs(base, exist_ok=True)
-os.makedirs(os.path.join(base, ".github", "workflows"), exist_ok=True)
 
 readme = r'''<h1 align="center">Hi 👋, I'm Ram Mohan</h1>
 <h3 align="center">Aspiring AI/ML Engineer | Data Science Enthusiast | Creative Technologist</h3>
