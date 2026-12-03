@@ -119,31 +119,3 @@ with open(os.path.join(base, ".github", "workflows", "snake.yml"), "w", encoding
 
 guide = """# Enhanced GitHub Profile
 
-## Setup
-1. Create a **public** GitHub repository whose name exactly matches your GitHub username.
-2. Upload `README.md` and the `.github/workflows/snake.yml` workflow from this ZIP.
-3. Replace every `YOUR_USERNAME` in `README.md` with your GitHub username.
-4. Replace `YOUR_LINKEDIN_USERNAME` with your LinkedIn profile username, or remove the LinkedIn badge if you do not want to show it.
-5. Open the repository's **Actions** tab, enable GitHub Actions if prompted, and run **Generate contribution snake** once using **Run workflow**.
-6. The workflow publishes the snake animation to the `output` branch. It will then update daily.
-
-## Files
-- `README.md` — profile layout, animated header, skills, projects, statistics and links.
-- `.github/workflows/snake.yml` — generates and publishes the contribution snake animation.
-
-## Notes
-- GitHub statistics cards are provided by third-party services and may occasionally be unavailable or rate-limited.
-- The contribution snake appears after the workflow successfully completes.
-"""
-with open(os.path.join(base, "SETUP.md"), "w", encoding="utf-8") as f:
-    f.write(guide)
-
-zip_path = "/mnt/data/github_profile_enhanced.zip"
-with zipfile.ZipFile(zip_path, "w", zipfile.ZIP_DEFLATED) as z:
-    for root, dirs, files in os.walk(base):
-        for name in files:
-            full = os.path.join(root, name)
-            arc = os.path.relpath(full, base)
-            z.write(full, arc)
-
-print(zip_path)
