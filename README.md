@@ -41,22 +41,6 @@
 | **ResearchMind AI** | AI-powered research companion | LLMs, RAG, Python |
 | **AI Projects** | Intelligent applications and automation experiments | Python, ML, NLP |
 
-### 📊 GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub statistics" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Most used languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
-</p>
-
-### 🐍 Contribution Activity
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake Animation" />
-</p>
 
 ### 🎯 Current Focus
 
@@ -81,41 +65,5 @@
 
 <p align="center"><i>"Building intelligence through code, creativity and continuous learning."</i></p>
 '''
-with open(os.path.join(base, "README.md"), "w", encoding="utf-8") as f:
-    f.write(readme)
 
-snake = r'''name: Generate contribution snake
-
-on:
-  schedule:
-    - cron: "0 0 * * *"
-  workflow_dispatch:
-
-permissions:
-  contents: write
-
-jobs:
-  generate:
-    runs-on: ubuntu-latest
-    steps:
-      - name: Generate snake animation
-        uses: Platane/snk@v3
-        with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
-
-      - name: Publish to output branch
-        uses: crazy-max/ghaction-github-pages@v4
-        with:
-          target_branch: output
-          build_dir: dist
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-'''
-with open(os.path.join(base, ".github", "workflows", "snake.yml"), "w", encoding="utf-8") as f:
-    f.write(snake)
-
-guide = """# Enhanced GitHub Profile
 
