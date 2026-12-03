@@ -1,6 +1,4 @@
-
-
-readme = r'''<h1 align="center">Hi 👋, I'm Ram Mohan</h1>
+<h1 align="center">Hi 👋, I'm Ram Mohan</h1>
 <h3 align="center">Aspiring AI/ML Engineer | Data Science Enthusiast | Creative Technologist</h3>
 
 <p align="center">
